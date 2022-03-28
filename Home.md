@@ -1,10 +1,11 @@
-Famoust libraries Jquery for Tables : 
+**Tables Libraries**: 
 
 DataTables : https://datatables.net/examples/basic_init/
 
 
 ===========================================================
-Chart Libraries : 
+
+**Chart Libraries** : 
 
 CHART JS :
 https://www.chartjs.org/docs/latest/getting-started/integration.html
